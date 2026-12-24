@@ -1,0 +1,24 @@
+{
+  "name": "Bazaar — Everyday Marketplace & Local Goods",
+  "short_name": "Bazaar",
+  "description": "Shop everyday goods, clothing, tech, pantry staples, and local favorites from independent sellers and neighborhood shops.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8f5",
+  "theme_color": "#1c1917",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/brand/bazaar-logo-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/bazaar-logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
